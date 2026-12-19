@@ -1,0 +1,77 @@
+{
+  "_comment": "多语言缉毒新闻检索词。每种语言一组 terms（OR 连接），gdelt_lang 是 GDELT sourcelang 的语言名，gnews 是 Google News 的地区版本(hl, gl, ceid)。词表由人工编写，未经实际检索验证，请根据误报/漏报情况增删。",
+  "exclude_title_patterns": [
+    "FDA approv", "drug price", "drug pricing", "prescription drug", "Big Pharma", "clinical trial", "Medicare", "Medicaid",
+    "drug shortage", "generic drug", "drugstore", "doping", "anti-doping", "drug review", "new drug application",
+    "medicamento", "precio de los medicamentos", "ensayo clínico", "dopaje",
+    "医保", "药品价格", "临床试验", "集采", "兴奋剂",
+    "klinische Studie", "Arzneimittelpreis", "essai clinique", "ensaio clínico", "preço dos medicamentos"
+  ],
+  "languages": {
+    "en": {
+      "gdelt_lang": "english",
+      "terms": ["\"drug seizure\"", "\"drug bust\"", "\"drug trafficking\"", "\"cocaine seizure\"", "\"fentanyl seizure\"", "\"methamphetamine\"", "\"drug cartel\"", "\"drug smuggling\"", "\"drug lab\"", "\"narcotics\"", "\"Drug Enforcement Administration\"", "Europol drugs"],
+      "gnews": [["en-US", "US", "US:en"], ["en-GB", "GB", "GB:en"], ["en-AU", "AU", "AU:en"], ["en-IN", "IN", "IN:en"], ["en-PH", "PH", "PH:en"]]
+    },
+    "es": {
+      "gdelt_lang": "spanish",
+      "terms": ["\"incautación de droga\"", "\"decomiso de droga\"", "narcotráfico", "\"tráfico de drogas\"", "\"cargamento de cocaína\"", "\"cártel\"", "\"laboratorio clandestino\"", "\"red de narcotráfico\"", "\"hachís\""],
+      "gnews": [["es", "ES", "ES:es"], ["es-419", "MX", "MX:es-419"], ["es-419", "CO", "CO:es-419"], ["es-419", "AR", "AR:es-419"]]
+    },
+    "pt": {
+      "gdelt_lang": "portuguese",
+      "terms": ["\"apreensão de drogas\"", "\"tráfico de drogas\"", "narcotráfico", "\"apreensão de cocaína\"", "\"operação antidrogas\""],
+      "gnews": [["pt-BR", "BR", "BR:pt-419"], ["pt-PT", "PT", "PT:pt-150"]]
+    },
+    "fr": {
+      "gdelt_lang": "french",
+      "terms": ["\"saisie de drogue\"", "\"trafic de stupéfiants\"", "\"trafic de drogue\"", "\"saisie de cocaïne\"", "\"réseau de stupéfiants\""],
+      "gnews": [["fr", "FR", "FR:fr"], ["fr", "BE", "BE:fr"]]
+    },
+    "zh": {
+      "gdelt_lang": "chinese",
+      "terms": ["缉毒", "毒品", "贩毒", "禁毒", "查获毒品", "制毒", "毒品案件"],
+      "gnews": [["zh-CN", "CN", "CN:zh-Hans"], ["zh-TW", "TW", "TW:zh-Hant"], ["zh-HK", "HK", "HK:zh-Hant"]]
+    },
+    "ru": {
+      "gdelt_lang": "russian",
+      "terms": ["\"изъятие наркотиков\"", "наркотрафик", "наркоторговля", "\"задержан с наркотиками\"", "наркопритон"],
+      "gnews": [["ru", "RU", "RU:ru"]]
+    },
+    "ar": {
+      "gdelt_lang": "arabic",
+      "terms": ["\"ضبط مخدرات\"", "\"تهريب المخدرات\"", "مخدرات", "الكبتاغون"],
+      "gnews": [["ar", "SA", "SA:ar"], ["ar", "EG", "EG:ar"]]
+    },
+    "de": {
+      "gdelt_lang": "german",
+      "terms": ["Drogenfund", "Drogenhandel", "Rauschgift", "\"Kokain sichergestellt\""],
+      "gnews": [["de", "DE", "DE:de"]]
+    },
+    "it": {
+      "gdelt_lang": "italian",
+      "terms": ["\"sequestro di droga\"", "\"traffico di stupefacenti\"", "narcotraffico", "\"sequestro cocaina\""],
+      "gnews": [["it", "IT", "IT:it"]]
+    },
+    "tr": {
+      "gdelt_lang": "turkish",
+      "terms": ["\"uyuşturucu operasyonu\"", "\"uyuşturucu ele geçirildi\"", "\"uyuşturucu kaçakçılığı\""],
+      "gnews": [["tr", "TR", "TR:tr"]]
+    },
+    "id": {
+      "gdelt_lang": "indonesian",
+      "terms": ["\"penyelundupan narkoba\"", "\"pengedar narkoba\"", "sabu", "narkotika"],
+      "gnews": [["id", "ID", "ID:id"]]
+    },
+    "ja": {
+      "gdelt_lang": "japanese",
+      "terms": ["\"麻薬 押収\"", "覚醒剤", "\"薬物 密輸\"", "\"大麻 摘発\""],
+      "gnews": [["ja", "JP", "JP:ja"]]
+    },
+    "ko": {
+      "gdelt_lang": "korean",
+      "terms": ["\"마약 적발\"", "\"마약 밀수\"", "필로폰", "\"마약 단속\""],
+      "gnews": [["ko", "KR", "KR:ko"]]
+    }
+  }
+}
