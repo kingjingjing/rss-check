@@ -1,0 +1,19 @@
+name: RSS recheck
+on:
+  workflow_dispatch:
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recheck failed feeds
+        run: |
+          python rss_checker.py --input Global_News_RSS_V2.checked.csv --retry-failed --workers 16 --timeout 30 --out-dir checked
+      - uses: actions/upload-artifact@v4
+        with:
+          name: checked-results
+          path: checked/
